@@ -1,0 +1,20 @@
+# Slipstream: picture credits
+
+Every wallpaper in this theme is a real photograph from Wikimedia Commons, used under the licence shown.
+Changes made to each: cropped to 16:9 from the centre, resized to 3840x2160, lightly sharpened, photographer credit added bottom-right, above the dock area, and a official team logo (colour) added top-right.
+Additionally, 1-mercedes.jpg was cropped and extended: the photo was scaled down to 80% and the left and top were filled with plain background colour taken from its own edges (green banner, grey track), so the whole car sits clear of the left edge; the car, driver and sponsors are unchanged real photo pixels.
+
+| File | Shows | Logo (top right) | Original | Photographer | Licence |
+|---|---|---|---|---|
+| 1-mercedes.jpg | Mercedes | Mercedes-AMG Petronas | [2026 Chinese GP - Mercedes - George Russell - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Mercedes_-_George_Russell_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 2-mclaren.jpg | McLaren | McLaren Racing | [2026 Chinese GP - McLaren - Lando Norris - FP1.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_McLaren_-_Lando_Norris_-_FP1.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 3-ferrari.jpg | Ferrari, car no. 16 | Scuderia Ferrari HP | [2026 Chinese GP - Ferrari - Charles Leclerc - FP1.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Ferrari_-_Charles_Leclerc_-_FP1.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 4-redbull.jpg | Red Bull | Oracle Red Bull Racing | [2026 Chinese GP - Red Bull - Max Verstappen - FP1.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Red_Bull_-_Max_Verstappen_-_FP1.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 5-aston.jpg | Aston Martin | Aston Martin Aramco | [2026 Chinese GP - Aston Martin - Fernando Alonso - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Aston_Martin_-_Fernando_Alonso_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 6-alpine.jpg | Alpine | Alpine F1 Team | [2026 Chinese GP - Alpine - Franco Colapinto - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Alpine_-_Franco_Colapinto_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 7-williams.jpg | Williams | Atlassian Williams | [2026 Chinese GP - Williams - Carlos Sainz - FP1.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Williams_-_Carlos_Sainz_-_FP1.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 8-racingbulls.jpg | Racing Bulls | Racing Bulls | [2026 Chinese GP - Racing Bulls - Arvid Lindblad - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Racing_Bulls_-_Arvid_Lindblad_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 9-haas.jpg | Haas | TGR Haas | [2026 Chinese GP - Haas - Oliver Bearman - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Haas_-_Oliver_Bearman_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 10-audi.jpg | Audi | Audi Revolut | [2026 Chinese GP - Audi - Gabriel Bortoleto - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Audi_-_Gabriel_Bortoleto_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 11-cadillac.jpg | Cadillac | Cadillac Formula 1 Team | [2026 Chinese GP - Cadillac - Valtteri Bottas - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Cadillac_-_Valtteri_Bottas_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| 12-ferrari-44.jpg | Ferrari, car no. 44 | Scuderia Ferrari HP | [2026 Chinese GP - Ferrari - Lewis Hamilton - Qualifying.jpg](https://commons.wikimedia.org/wiki/File:2026_Chinese_GP_-_Ferrari_-_Lewis_Hamilton_-_Qualifying.jpg) | Liauzh | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
